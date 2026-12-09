@@ -1,0 +1,275 @@
+/**
+ * Portfolio Data Configuration (Bilingual: TH / EN)
+ * แก้ไขข้อมูลส่วนตัว ผลงาน และทักษะได้ที่ไฟล์นี้โดยตรง
+ */
+window.PORTFOLIO_DATA = {
+  profile: {
+    initials: "AW",
+    nameTh: "เอื้อสกุล วรรณสาร",
+    nameThPlaceholderHint: "Aueasakun Wannasan",
+    nameEn: "Aueasakun Wannasan",
+    roleTh: "วิศวกรเมคคาทรอนิกส์และหุ่นยนต์",
+    roleEn: "Mechatronics & Robotics Engineer",
+    taglineTh: "ออกแบบและพัฒนาระบบอัตโนมัติ ฮาร์ดแวร์ IoT งานเขียนแบบ 3 มิติ และงานทดสอบอิเล็กทรอนิกส์ ตั้งแต่ต้นแบบจนถึงการใช้งานจริง",
+    taglineEn: "Designing and building automation systems, IoT hardware, 3D CAD enclosures, and electronics test setups — from prototype to field reliability.",
+    bioTh: "จบการศึกษาระดับปริญญาตรี สาขาวิศวกรรมเมคคาทรอนิกส์และหุ่นยนต์ มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน วิทยาเขตขอนแก่น มีประสบการณ์ฝึกงานด้านการทดสอบอุปกรณ์อิเล็กทรอนิกส์ในฝ่าย R&D งานซ่อมบำรุงระบบเครื่องจักรโรงงาน และงานซ่อมแผงวงจร สามารถเขียนโปรแกรม PLC, ใช้งาน ESP32 / Raspberry Pi, เขียนแบบ 3 มิติด้วย SolidWorks และพิมพ์งาน 3D รวมถึงออกแบบวงจรและบัดกรีได้",
+    bioEn: "Mechatronics and Robotics Engineering graduate from RMUTI Khon Kaen Campus with hands-on experience in R&D electronics testing, industrial machine maintenance, and PCB troubleshooting. Skilled in PLC programming, ESP32 & Raspberry Pi, Python/C++, SolidWorks 3D modeling, 3D printing, circuit design, and soldering.",
+    locationTh: "อ.ท่าลี่ จ.เลย (พร้อมย้ายพื้นที่ปฏิบัติงาน)",
+    locationEn: "Tha Li, Loei, Thailand (Open to relocation)",
+    phone: "094-718-5893",
+    email: "aue142loei@gmail.com",
+    availabilityTh: "พร้อมเริ่มงานทันที",
+    availabilityEn: "Available for opportunities",
+    // ใส่ลิงก์เว็บ Portfolio จริงหลังอัปโหลดขึ้นอินเทอร์เน็ต (เช่น https://aueasakun.netlify.app)
+    // หากเว้นว่างไว้ ระบบ QR Code จะดึง URL ปัจจุบันให้อัตโนมัติเมื่อเปิดผ่านเว็บจริง
+    publicUrl: ""
+  },
+
+  highlights: [
+    {
+      value: "3+",
+      labelTh: "โครงงานวิศวกรรมหลัก",
+      labelEn: "Core Engineering Projects"
+    },
+    {
+      value: "20 เดือน",
+      valueEn: "20 Mos",
+      labelTh: "ประสบการณ์ฝึกงานรวม",
+      labelEn: "Combined Internship Experience"
+    },
+    {
+      value: "3.42",
+      labelTh: "เกรดเฉลี่ย วศ.บ. (GPAX)",
+      labelEn: "B.Eng. GPAX"
+    },
+    {
+      value: "98.99%",
+      labelTh: "ประสิทธิภาพเครื่องอบโอโซน",
+      labelEn: "Ozone Disinfection Rate"
+    }
+  ],
+
+  categories: [
+    { id: "all", labelTh: "ทั้งหมด", labelEn: "All" },
+    { id: "iot", labelTh: "IoT & Embedded", labelEn: "IoT & Embedded" },
+    { id: "automation", labelTh: "ระบบอัตโนมัติ & นิวเมติกส์", labelEn: "Automation & Pneumatics" },
+    { id: "hardware", labelTh: "ฮาร์ดแวร์ & อิเล็กทรอนิกส์", labelEn: "Hardware & Electronics" }
+  ],
+
+  projects: [
+    {
+      id: "iot-temp-monitor",
+      category: "iot",
+      featured: true,
+      levelTh: "โครงงานระดับปริญญาตรี",
+      levelEn: "Bachelor's Project",
+      year: "2025 – 2026",
+      titleTh: "ระบบเซนเซอร์วัดอุณหภูมิและแสดงผลเรียลไทม์ผ่าน IoT",
+      titleEn: "Real-Time Temperature Monitoring System via IoT",
+      summaryTh: "ชุดเซนเซอร์วัดอุณหภูมิแบบไร้สายด้วย ESP32 และ DHT11 ส่งข้อมูลผ่านโปรโตคอล MQTT ไปยัง Raspberry Pi เพื่อแสดงผลบนหน้าจอมอนิเตอร์และบันทึก Log อัตโนมัติ",
+      summaryEn: "Wireless temperature sensing node built with ESP32 and DHT11, streaming real-time readings via MQTT to a Raspberry Pi dashboard with automated logging.",
+      tags: ["ESP32", "Raspberry Pi", "MQTT", "Python", "DHT11", "SolidWorks"],
+      metrics: [
+        { labelTh: "ระยะทดสอบไร้สาย", labelEn: "Wireless Range", value: "0 – 50 m" },
+        { labelTh: "ทดสอบต่อเนื่อง", labelEn: "Endurance Test", valueTh: "11 วัน", valueEn: "11 Days" },
+        { labelTh: "รอบบันทึกข้อมูล", labelEn: "Log Interval", valueTh: "ทุก 30 นาที", valueEn: "Every 30 min" }
+      ],
+      detailsTh: [
+        "ออกแบบชุดวัดอุณหภูมิด้วยบอร์ด ESP32 เชื่อมต่อเซนเซอร์ DHT11 และเขียนเฟิร์มแวร์ส่งข้อมูลผ่าน Wi-Fi ด้วยโปรโตคอล MQTT",
+        "พัฒนาฝั่งรับข้อมูลบน Raspberry Pi ด้วย Python เพื่อแสดงผลค่าอุณหภูมิแบบเรียลไทม์บนหน้าจอมอนิเตอร์ พร้อมบันทึกไฟล์ข้อมูล (Data Logging) ทุกๆ 30 นาที",
+        "ออกแบบเคสป้องกันด้วย SolidWorks และขึ้นรูปด้วยเครื่องพิมพ์ 3 มิติ เพื่อใช้งานภาคสนาม",
+        "ดำเนินการทดสอบเสถียรภาพต่อเนื่อง 11 วัน ที่ระยะ 0–50 เมตร เพื่อวิเคราะห์ปัญหาข้อมูลสูญหาย (Data Loss) และการหลุดของการเชื่อมต่อ"
+      ],
+      detailsEn: [
+        "Built a wireless temperature sensing unit using ESP32 and DHT11, transmitting telemetry over Wi-Fi using the MQTT protocol.",
+        "Developed a Python receiver and monitor dashboard on Raspberry Pi with automated log file storage every 30 minutes.",
+        "Designed custom protective enclosures in SolidWorks and fabricated parts via 3D printing.",
+        "Executed an 11-day continuous field reliability test across 0–50 meters to analyze data loss and connection drop patterns."
+      ],
+      accent: "#1d4ed8",
+      icon: "iot",
+      image: "" // ใส่ path รูปภาพได้ เช่น "assets/project-iot.jpg"
+    },
+    {
+      id: "conveyor-sorter",
+      category: "automation",
+      featured: true,
+      levelTh: "โครงงานระดับ ปวส.",
+      levelEn: "High Vocational Project",
+      year: "2023 – 2024",
+      titleTh: "เครื่องสายพานลำเลียงคัดแยกโลหะและอโลหะอัตโนมัติ",
+      titleEn: "Automated Metal & Non-Metal Conveyor Sorting Machine",
+      summaryTh: "ระบบสายพานคัดแยกชิ้นงานอัตโนมัติโดยใช้เซนเซอร์ตรวจจับ 2 ชนิด ร่วมกับกระบอกสูบนิวเมติกส์ในการผลักคัดแยกชิ้นงานตามประเภทวัสดุ",
+      summaryEn: "Automated conveyor sorting system combining dual proximity sensors and a pneumatic pusher actuator to separate metal and non-metal workpieces.",
+      tags: ["Pneumatic System", "Inductive Sensor", "Capacitive Sensor", "Automation", "Control Wiring"],
+      metrics: [
+        { labelTh: "การตรวจจับ", labelEn: "Detection", valueTh: "เซนเซอร์ 2 ชนิด", valueEn: "Dual Sensors" },
+        { labelTh: "ชุดขับคัดแยก", labelEn: "Actuator", valueTh: "นิวเมติกส์ลม", valueEn: "Pneumatic Pusher" },
+        { labelTh: "ประเภทชิ้นงาน", labelEn: "Target", valueTh: "โลหะ / อโลหะ", valueEn: "Metal / Non-Metal" }
+      ],
+      detailsTh: [
+        "ออกแบบโครงสร้างและติดตั้งระบบสายพานลำเลียงสำหรับคัดแยกชิ้นงานโลหะและอโลหะ",
+        "ติดตั้งและปรับตั้งเซนเซอร์ตรวจจับ 2 ตัว แยกการตรวจจับวัตถุโลหะและอโลหะอย่างแม่นยำ",
+        "ออกแบบวงจรควบคุมระบบนิวเมติกส์ลมเพื่อสั่งกระบอกสูบผลักคัดแยกชิ้นงานออกจากสายพานตามสัญญาณเซนเซอร์"
+      ],
+      detailsEn: [
+        "Constructed a conveyor belt sorting mechanism for classifying metallic and non-metallic parts.",
+        "Integrated two distinct sensors to accurately differentiate metal and non-metal objects on the line.",
+        "Implemented a pneumatic pusher control system triggered by sensor signals to divert sorted parts off the conveyor."
+      ],
+      accent: "#0f766e",
+      icon: "automation",
+      image: ""
+    },
+    {
+      id: "ozone-sterilizer",
+      category: "hardware",
+      featured: true,
+      levelTh: "โครงงานระดับ ปวช.",
+      levelEn: "Vocational Project",
+      year: "2020 – 2022",
+      titleTh: "ตู้อบโอโซนฆ่าเชื้อโรค",
+      titleEn: "Ozone Sterilization Cabinet",
+      summaryTh: "ออกแบบและประกอบตู้อบโอโซนสำหรับฆ่าเชื้อโรค พร้อมระบบควบคุมการทำงานและทดสอบประสิทธิภาพการฆ่าเชื้อได้ถึง 98.99%",
+      summaryEn: "Designed and fabricated an ozone sterilization cabinet achieving a 98.99% disinfection rate.",
+      tags: ["Circuit Design", "Soldering", "Ozone Generator", "Hardware Fabrication"],
+      metrics: [
+        { labelTh: "ประสิทธิภาพฆ่าเชื้อ", labelEn: "Disinfection Rate", value: "98.99%" },
+        { labelTh: "ระดับโครงงาน", labelEn: "Level", valueTh: "ปวช. อิเล็กทรอนิกส์", valueEn: "Vocational" }
+      ],
+      detailsTh: [
+        "ออกแบบวงจรไฟฟ้าและระบบควบคุมการทำงานของชุดกำเนิดโอโซนภายในตู้อบ",
+        "ประกอบและบัดกรีชุดควบคุม พร้อมทดสอบการทำงานจริงเพื่อความปลอดภัยและความเสถียร",
+        "ผ่านการทดสอบประสิทธิภาพในการฆ่าเชื้อโรคได้สูงถึง 98.99%"
+      ],
+      detailsEn: [
+        "Designed the electrical circuit and control timing for the internal ozone generation unit.",
+        "Assembled, wired, and soldered the hardware enclosure with safety verification.",
+        "Validated disinfection performance achieving a 98.99% sterilization rate."
+      ],
+      accent: "#0369a1",
+      icon: "hardware",
+      image: ""
+    },
+    {
+      id: "delta-psu-testing",
+      category: "hardware",
+      featured: false,
+      levelTh: "ประสบการณ์ฝึกงาน R&D",
+      levelEn: "R&D Internship",
+      year: "2026 (8 เดือน / 8 Mos)",
+      titleTh: "การทดสอบชุดจ่ายไฟ (PSU) และชิ้นส่วน CBU — Delta Electronics",
+      titleEn: "PSU & CBU Hardware Testing — Delta Electronics (R&D TE CDBU)",
+      summaryTh: "สนับสนุนทีมวิศวกรทดสอบในฝ่าย R&D ตรวจวัดสัญญาณเซนเซอร์ วิเคราะห์ความสมบูรณ์ของสัญญาณ และบันทึกผลการทดสอบชุดจ่ายไฟ",
+      summaryEn: "Supported R&D test engineers in validating Power Supply Units (PSU) and CBU components, measuring sensor outputs, and verifying signal integrity.",
+      tags: ["PSU Testing", "Signal Integrity", "Sensor Measurement", "R&D QA"],
+      metrics: [
+        { labelTh: "หน่วยงาน", labelEn: "Department", value: "R&D TE CDBU" },
+        { labelTh: "ระยะเวลา", labelEn: "Duration", valueTh: "8 เดือน", valueEn: "8 Months" }
+      ],
+      detailsTh: [
+        "ช่วยวิศวกรทดสอบการทำงานของชุดจ่ายไฟ (PSU) และชิ้นส่วน CBU ตามขั้นตอนมาตรฐาน",
+        "ตรวจวัดค่าจากเซนเซอร์ จดบันทึกข้อมูลการทดสอบอย่างเป็นระบบ และตรวจสอบความสมบูรณ์ของสัญญาณ"
+      ],
+      detailsEn: [
+        "Assisted senior test engineers in evaluating Power Supply Units (PSU) and CBU assemblies.",
+        "Measured sensor outputs, logged diagnostic test data, and checked signal integrity."
+      ],
+      accent: "#1e3a8a",
+      icon: "testing",
+      image: ""
+    }
+  ],
+
+  experience: [
+    {
+      roleTh: "นักศึกษาฝึกงาน (Test Engineering Intern)",
+      roleEn: "Test Engineering Intern",
+      org: "Delta Electronics (Thailand) PCL | R&D TE CDBU",
+      periodTh: "ก.ค. 2569 (8 เดือน)",
+      periodEn: "Jul 2026 (8 Months)",
+      bulletsTh: [
+        "ช่วยวิศวกรทดสอบการทำงานของชุดจ่ายไฟ (PSU) และชิ้นส่วน CBU",
+        "วัดค่าจากเซนเซอร์ จดบันทึกข้อมูลการทดสอบ และตรวจเช็คความสมบูรณ์ของสัญญาณ"
+      ],
+      bulletsEn: [
+        "Assisted senior engineers in testing Power Supply Units (PSU) and CBU components.",
+        "Measured sensor outputs, recorded diagnostic data, and checked signal integrity."
+      ]
+    },
+    {
+      roleTh: "นักศึกษาฝึกงานช่างเทคนิควิศวกรรม (Engineering Technician Intern)",
+      roleEn: "Engineering Technician Intern",
+      org: "Engineering Technology Maintenance Service Co., Ltd.",
+      periodTh: "10 เดือน",
+      periodEn: "10 Months",
+      bulletsTh: [
+        "ฝึกงานซ่อมบำรุงและตรวจแก้ปัญหาของระบบเมคคาทรอนิกส์ในโรงงานอุตสาหกรรม",
+        "ช่วยงานบำรุงรักษาตามรอบ (PM) ตรวจเช็คตู้ควบคุมไฟฟ้า และซ่อมอุปกรณ์ฮาร์ดแวร์"
+      ],
+      bulletsEn: [
+        "Maintained and troubleshot industrial mechatronic systems across a 10-month placement.",
+        "Supported preventive maintenance (PM), electrical control panel checks, and hardware repairs."
+      ]
+    },
+    {
+      roleTh: "นักศึกษาฝึกงานช่างอิเล็กทรอนิกส์ (Electronics Technician Intern)",
+      roleEn: "Electronics Technician Intern",
+      org: "ร้านท่าลี่จานดาวเทียม จ.เลย",
+      orgEn: "Tha Li Satellite Dish Shop — Loei",
+      periodTh: "2 เดือน",
+      periodEn: "2 Months",
+      bulletsTh: [
+        "ติดตั้งจานดาวเทียม ปรับจูนสัญญาณ RF เดินสาย และซ่อมแผงวงจรเครื่องรับสัญญาณ"
+      ],
+      bulletsEn: [
+        "Installed satellite dishes, tuned RF signals, ran wiring, and repaired receiver circuit boards."
+      ]
+    }
+  ],
+
+  skillGroups: [
+    {
+      titleTh: "ไมโครคอนโทรลเลอร์ & IoT",
+      titleEn: "Microcontrollers & IoT",
+      items: ["ESP32", "Raspberry Pi", "Arduino", "MQTT Protocol", "Wi-Fi Telemetry", "Serial Comm", "DHT11 Sensors"]
+    },
+    {
+      titleTh: "โปรแกรม & เขียนแบบ 3 มิติ",
+      titleEn: "Programming & 3D CAD",
+      items: ["PLC Programming", "Python", "C / C++", "SolidWorks (3D & Enclosure)", "Cura Slicer"]
+    },
+    {
+      titleTh: "งานช่าง ฮาร์ดแวร์ & ทดสอบ",
+      titleEn: "Hardware, Testing & Fab",
+      items: ["Pneumatic Systems", "3D Printing (PETG/ABS/Resin)", "Circuit Design", "Soldering", "Data Loss Analysis", "PSU & Signal Check"]
+    }
+  ],
+
+  education: [
+    {
+      degreeTh: "วิศวกรรมศาสตรบัณฑิต (วศ.บ.) วิศวกรรมเมคคาทรอนิกส์และหุ่นยนต์",
+      degreeEn: "B.Eng. in Mechatronics and Robotics Engineering",
+      schoolTh: "มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน วิทยาเขตขอนแก่น",
+      schoolEn: "Rajamangala University of Technology Isan, Khon Kaen Campus",
+      period: "2025 – 2026",
+      gpax: "3.42"
+    },
+    {
+      degreeTh: "ปวส. เมคคาทรอนิกส์และหุ่นยนต์",
+      degreeEn: "High Vocational Certificate in Mechatronics and Robotics",
+      schoolTh: "วิทยาลัยเทคนิคเลย",
+      schoolEn: "Loei Technical College",
+      period: "2023 – 2024",
+      gpax: "3.56"
+    },
+    {
+      degreeTh: "ปวช. อิเล็กทรอนิกส์",
+      degreeEn: "Vocational Certificate in Electronics",
+      schoolTh: "วิทยาลัยเทคนิคเลย",
+      schoolEn: "Loei Technical College",
+      period: "2020 – 2022",
+      gpax: "3.69"
+    }
+  ]
+};

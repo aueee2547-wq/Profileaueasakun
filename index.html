@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aueasakun Wannasan — Portfolio | วิศวกรเมคคาทรอนิกส์และหุ่นยนต์</title>
+  <meta name="description"
+    content="แฟ้มสะสมผลงานวิศวกรรมเมคคาทรอนิกส์และหุ่นยนต์ของ Aueasakun Wannasan — IoT, ระบบอัตโนมัติ, PLC, SolidWorks และงานทดสอบอิเล็กทรอนิกส์" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Sarabun:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge" id="brandInitials">AW</span>
+        <span class="brand-text">
+          <strong id="brandName">Aueasakun W.</strong>
+          <small data-i18n="navSubtitle">Mechatronics Portfolio</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects" data-i18n="navProjects">ผลงาน</a>
+        <a href="#experience" data-i18n="navExperience">ประสบการณ์</a>
+        <a href="#skills" data-i18n="navSkills">ทักษะ</a>
+        <a href="#qr-studio" data-i18n="navQr">QR เรซูเม่</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="langToggle" type="button" title="Switch Language">EN</button>
+        <button class="icon-btn" id="themeToggle" type="button" title="Toggle Dark Mode" aria-label="Toggle theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5" />
+            <path
+              d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+          </svg>
+          <svg id="themeIconMoon" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <a href="#qr-studio" class="btn btn-primary btn-sm" data-i18n="navQrCta">สร้าง QR ใส่เรซูเม่</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span id="availabilityText">พร้อมเริ่มงานทันที</span>
+          </div>
+          <h1 class="hero-title" id="heroName">Aueasakun Wannasan</h1>
+          <p class="hero-role" id="heroRole">วิศวกรเมคคาทรอนิกส์และหุ่นยนต์</p>
+          <p class="hero-tagline" id="heroTagline"></p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="heroBtnProjects">ชมผลงานทั้งหมด</a>
+            <a href="#qr-studio" class="btn btn-outline" data-i18n="heroBtnQr">ดาวน์โหลด QR Code เรซูเม่</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="heroBtnContact">ช่องทางติดต่อ</a>
+          </div>
+
+          <div class="hero-meta">
+            <span id="heroLocation"></span>
+            <span>•</span>
+            <a id="heroEmailLink" href="mailto:aue142loei@gmail.com">aue142loei@gmail.com</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-card-header">
+            <div>
+              <span class="mono-label" data-i18n="heroCardLabel">PORTFOLIO QR PASS</span>
+              <h2 class="hero-card-title" data-i18n="heroCardTitle">สแกนเพื่อชมหน้าเว็บผลงาน</h2>
+            </div>
+            <span class="chip" data-i18n="heroCardChip">Mobile Ready</span>
+          </div>
+
+          <div class="hero-qr-box">
+            <div id="heroQrPreview" class="qr-frame-small"></div>
+            <div class="hero-qr-info">
+              <div class="qr-url-pill" id="heroQrUrlDisplay"></div>
+              <p class="hero-qr-hint" id="heroQrHint"></p>
+              <div class="hero-qr-btns">
+                <a href="#qr-studio" class="btn btn-sm btn-primary" data-i18n="heroQrEdit">ปรับแต่ง / ดาวน์โหลด QR</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-bio-mini" id="heroBioMini"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="highlights">
+      <div class="container">
+        <div class="highlights-grid" id="highlightsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="projectsKicker">ENGINEERING PORTFOLIO</span>
+            <h2 class="section-title" data-i18n="projectsTitle">ผลงานและโครงงานวิศวกรรม</h2>
+            <p class="section-desc" data-i18n="projectsDesc">คลิกที่แต่ละการ์ดเพื่อดูรายละเอียดทางเทคนิค ผลการทดสอบ
+              และเทคโนโลยีที่ใช้</p>
+          </div>
+          <div class="filter-bar" id="filterBar" role="tablist"></div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section section-alt">
+      <div class="container two-col-layout">
+        <div>
+          <span class="section-kicker" data-i18n="expKicker">EXPERIENCE</span>
+          <h2 class="section-title" data-i18n="expTitle">ประสบการณ์ฝึกงาน</h2>
+          <div class="timeline" id="experienceList"></div>
+        </div>
+
+        <div>
+          <span class="section-kicker" data-i18n="eduKicker">EDUCATION</span>
+          <h2 class="section-title" data-i18n="eduTitle">ประวัติการศึกษา</h2>
+          <div class="edu-stack" id="educationList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="skillsKicker">TECHNICAL STACK</span>
+            <h2 class="section-title" data-i18n="skillsTitle">ทักษะและความสามารถทางเทคนิค</h2>
+          </div>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- QR Code Studio for Resume -->
+    <section id="qr-studio" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="qrKicker">RESUME QR STUDIO</span>
+            <h2 class="section-title" data-i18n="qrTitle">QR Code สำหรับนำไปใส่ในเรซูเม่</h2>
+            <p class="section-desc" data-i18n="qrDesc">
+              สร้างและดาวน์โหลด QR Code ความละเอียดสูง (PNG / SVG) สำหรับวางบนเรซูเม่ เพื่อให้ HR
+              หรือหัวหน้างานสแกนเข้ามาดูผลงานนี้ได้ทันที
+            </p>
+          </div>
+        </div>
+
+        <div class="qr-studio-grid">
+          <div class="qr-controls-card">
+            <div class="local-warning hidden" id="localUrlWarning">
+              <strong data-i18n="qrLocalWarnTitle">คำแนะนำก่อนนำไปพิมพ์ลงเรซูเม่</strong>
+              <p data-i18n="qrLocalWarnBody">
+                ขณะนี้คุณกำลังเปิดไฟล์แบบออฟไลน์ในเครื่อง หากนำลิงก์เครื่องตัวเองไปทำ QR Code
+                มือถือคนอื่นจะสแกนเปิดไม่ได้ — ให้นำไฟล์ในโฟลเดอร์นี้ขึ้น GitHub Pages ก่อน แล้วนำลิงก์
+                https://...github.io/... มาวางในช่องด้านล่าง (หรือเปิดผ่านลิงก์ GitHub Pages โดยตรง
+                ระบบจะดึงลิงก์ให้อัตโนมัติ)
+              </p>
+            </div>
+
+            <div class="form-group">
+              <label for="qrUrlInput" data-i18n="qrUrlLabel">ลิงก์เว็บไซต์ผลงาน (URL ที่ต้องการให้สแกนเปิด)</label>
+              <div class="input-row">
+                <input type="url" id="qrUrlInput" placeholder="https://username.github.io/portfolio/" />
+                <button type="button" class="btn btn-outline btn-sm" id="useCurrentUrlBtn" data-i18n="qrUseCurrent">ใช้
+                  URL ปัจจุบัน</button>
+              </div>
+              <small class="field-help" data-i18n="qrUrlHelp">แนะนำให้ใช้ URL ที่สั้นและขึ้นต้นด้วย https://
+                เพื่อให้ง่ายต่อการสแกนแม้พิมพ์ขนาดเล็กบนกระดาษ A4</small>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="qrCaptionInput" data-i18n="qrCaptionLabel">ข้อความใต้ QR (บนไฟล์ PNG)</label>
+                <input type="text" id="qrCaptionInput" value="Scan for Portfolio" maxlength="32" />
+              </div>
+
+              <div class="form-group">
+                <label for="qrEcSelect" data-i18n="qrEcLabel">ระดับความทนทาน (Error Correction)</label>
+                <select id="qrEcSelect">
+                  <option value="M" selected>M (15% — สมดุล สแกนง่าย)</option>
+                  <option value="H">H (30% — ทนรอยยับ/พิมพ์เล็ก)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label data-i18n="qrColorLabel">โทนสี QR Code</label>
+              <div class="color-presets" id="qrColorPresets">
+                <button type="button" class="color-dot active" data-color="#0f2942" style="--swatch:#0f2942"
+                  title="Navy (เข้าชุดกับเรซูเม่)">Navy</button>
+                <button type="button" class="color-dot" data-color="#0f172a" style="--swatch:#0f172a"
+                  title="Classic Black">Black</button>
+                <button type="button" class="color-dot" data-color="#1d4ed8" style="--swatch:#1d4ed8"
+                  title="Cobalt Blue">Cobalt</button>
+              </div>
+            </div>
+
+            <div class="download-actions">
+              <button type="button" class="btn btn-primary" id="downloadPngBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span data-i18n="qrDownloadPng">ดาวน์โหลด PNG (1024px)</span>
+              </button>
+              <button type="button" class="btn btn-outline" id="downloadSvgBtn">
+                <span data-i18n="qrDownloadSvg">ดาวน์โหลด SVG</span>
+              </button>
+            </div>
+
+            <div class="deploy-tips">
+              <h3 data-i18n="deployTitle">วิธีเปิดใช้งาน GitHub Pages ฟรี (ไม่ต้องติดตั้ง Git)</h3>
+              <ol>
+                <li data-i18n="deployStep1"><strong>สร้าง Repository บน GitHub:</strong> เข้า
+                  <code>github.com/new</code> ตั้งชื่อ เช่น <code>portfolio</code> (เลือก Public) แล้วกด Create
+                  repository</li>
+                <li data-i18n="deployStep2"><strong>อัปโหลดไฟล์:</strong> กด <em>uploading an existing file</em>
+                  ลากไฟล์ทั้งหมดใน <code>portfolio-aueasakun</code> ไปวาง แล้วกด Commit changes</li>
+                <li data-i18n="deployStep3"><strong>เปิด GitHub Pages:</strong> เข้า <strong>Settings → Pages</strong>
+                  เลือก Source เป็น <code>Deploy from a branch</code> → <code>main</code> → <code>/ (root)</code> แล้วกด
+                  Save จากนั้นเปิดลิงก์ <code>https://username.github.io/portfolio/</code> เพื่อดาวน์โหลด QR Code
+                  ไปใส่เรซูเม่ได้เลย</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="qr-preview-card">
+            <div class="qr-preview-stage">
+              <div id="studioQrSvgWrap" class="qr-svg-box"></div>
+              <div id="studioQrCaptionPreview" class="qr-caption-preview">Scan for Portfolio</div>
+              <div id="studioQrUrlTag" class="qr-url-tag"></div>
+            </div>
+
+            <div class="resume-mockup">
+              <div class="mockup-label" data-i18n="mockupLabel">ตัวอย่างเมื่อวางในมุมเรซูเม่</div>
+              <div class="mockup-sheet">
+                <div class="mockup-header">
+                  <div>
+                    <div class="mockup-name">Aueasakun Wannasan</div>
+                    <div class="mockup-role">Mechatronics &amp; Robotics Engineer</div>
+                  </div>
+                  <div class="mockup-qr-slot">
+                    <div id="mockupQrMini"></div>
+                    <span>Portfolio</span>
+                  </div>
+                </div>
+                <div class="mockup-lines">
+                  <span></span><span></span><span class="short"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <span class="section-kicker" data-i18n="contactKicker">CONTACT</span>
+            <h2 class="section-title" data-i18n="contactTitle">ติดต่อสอบถามหรือนัดสัมภาษณ์</h2>
+            <p class="section-desc" data-i18n="contactDesc">ยินดีรับโอกาสงานด้านวิศวกรรมเมคคาทรอนิกส์ ระบบอัตโนมัติ IoT
+              และงานทดสอบอิเล็กทรอนิกส์</p>
+          </div>
+          <div class="contact-actions">
+            <a class="contact-pill" href="tel:0947185893">
+              <strong>Tel:</strong> 094-718-5893
+            </a>
+            <a class="contact-pill" href="mailto:aue142loei@gmail.com">
+              <strong>Email:</strong> aue142loei@gmail.com
+            </a>
+            <button type="button" class="btn btn-outline btn-sm" id="copyContactBtn"
+              data-i18n="copyEmailBtn">คัดลอกอีเมล</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="footerYear"></span> Aueasakun Wannasan — Engineering Portfolio</span>
+      <span id="toastMsg" class="toast hidden"></span>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop hidden" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Close">×</button>
+      <div class="modal-visual" id="modalVisual"></div>
+      <div class="modal-body">
+        <span class="chip" id="modalLevel"></span>
+        <h3 id="modalTitle" class="modal-title"></h3>
+        <p id="modalSummary" class="modal-summary"></p>
+        <div class="modal-metrics" id="modalMetrics"></div>
+        <h4 class="modal-subhead" data-i18n="modalDetailsHeading">รายละเอียดการดำเนินงาน</h4>
+        <ul class="modal-list" id="modalDetails"></ul>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="qrExportCanvas" style="display:none;"></canvas>
+
+  <script src="data.js"></script>
+  <script src="qr.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
